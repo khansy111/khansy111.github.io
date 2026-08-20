@@ -621,7 +621,7 @@ document.addEventListener(
                 "Backstreet Boys",
 
             src:
-                "assets/music/song1.mp3"
+                "song1.mp3"
         },
 
         {
@@ -632,7 +632,7 @@ document.addEventListener(
                 "Troye Sivan",
 
             src:
-                "assets/music/song2.mp3"
+                "song2.mp3"
         },
 
         {
@@ -643,7 +643,7 @@ document.addEventListener(
                 "Westlife",
 
             src:
-                "assets/music/song3.mp3"
+                "song3.mp3"
         }
 
     ];
