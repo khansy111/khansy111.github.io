@@ -615,7 +615,7 @@ document.addEventListener(
 
         {
             title:
-                "KITAt",
+                "KITA",
 
             artist:
                 "Sheila On 7",
