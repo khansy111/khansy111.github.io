@@ -143,7 +143,7 @@ document.addEventListener(
     ================================================== */
 
     const correctPIN =
-        "1111";
+        "0809";
 
 
     let currentPIN =
